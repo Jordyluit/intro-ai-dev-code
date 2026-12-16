@@ -1,0 +1,4 @@
+	                   Model A (slechte data)	         Model B (goede data)
+Aantal goed (van 10)	      4	                                  10
+Score in procenten	          40 %                                100%
+Wat ging vooral fout?	      de bril 	                          niks
